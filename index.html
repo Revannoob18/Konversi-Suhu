@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temperature Converter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Temperature Converter</h1>
+            <button id="dark-mode-toggle" class="toggle-btn">🌙</button>
+        </header>
+        <main>
+            <div class="converter-card">
+                <div class="input-group">
+                    <label for="input-temp">Enter Temperature</label>
+                    <input type="number" id="input-temp" placeholder="e.g., 25" step="any">
+                </div>
+                <div class="select-group">
+                    <div class="select-wrapper">
+                        <label for="from-unit">From</label>
+                        <select id="from-unit">
+                            <option value="Celsius" title="Celsius (°C)">Celsius (°C)</option>
+                            <option value="Fahrenheit" title="Fahrenheit (°F)">Fahrenheit (°F)</option>
+                            <option value="Kelvin" title="Kelvin (K)">Kelvin (K)</option>
+                            <option value="Reamur" title="Reamur (°R)">Reamur (°R)</option>
+                        </select>
+                    </div>
+                    <button id="swap-btn" class="swap-btn">⇄</button>
+                    <div class="select-wrapper">
+                        <label for="to-unit">To</label>
+                        <select id="to-unit">
+                            <option value="Fahrenheit" title="Fahrenheit (°F)">Fahrenheit (°F)</option>
+                            <option value="Celsius" title="Celsius (°C)">Celsius (°C)</option>
+                            <option value="Kelvin" title="Kelvin (K)">Kelvin (K)</option>
+                            <option value="Reamur" title="Reamur (°R)">Reamur (°R)</option>
+                        </select>
+                    </div>
+                </div>
+                <button id="convert-btn" class="convert-btn">Convert</button>
+                <div id="loading" class="loading hidden">Converting...</div>
+                <div class="result-group">
+                    <label>Result</label>
+                    <div class="result-display">
+                        <span id="result-value">0.00</span>
+                        <span id="result-unit">°F</span>
+                        <button id="copy-btn" class="copy-btn" title="Copy result">📋</button>
+                    </div>
+                </div>
+            </div>
+            <div class="history-card">
+                <h2>Conversion History</h2>
+                <ul id="history-list"></ul>
+                <button id="clear-history-btn" class="clear-btn">Clear History</button>
+            </div>
+        </main>
+        <footer>
+            Created with ❤️ by Developer
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
